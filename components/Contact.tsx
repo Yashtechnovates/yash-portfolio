@@ -232,7 +232,7 @@ Message: ${form.message}
                     ) : (
                       <>
                         <Send className="w-4 h-4" />
-                        Contact Me Now
+                        Contact us Now
                       </>
                     )}
                   </button>
