@@ -1,4 +1,4 @@
-import { Code2, Mail, Phone, Github, Linkedin, Twitter } from 'lucide-react';
+import { Code2, Mail, Phone, Github, Linkedin, Twitter, Instagram } from 'lucide-react';
 
 const navLinks = [
   { label: 'Home', href: '#hero' },
@@ -15,7 +15,7 @@ const services = [
   'Landing Page',
   'Portfolio Website',
 ];
-
+const LOCATIONS = ["Pattabiram,Chennai", "B5 Road,Elise Nagar,Madurai"];
 export default function Footer() {
   const scrollTo = (href: string) => {
     const el = document.querySelector(href);
@@ -35,13 +35,20 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-sm leading-relaxed mb-6">
-              We build modern, fast, and responsive websites that help businesses grow online with MERN and MEAN stack expertise.
+              AI/ML • Data Science • MERN/MEAN • Cybersecurity • Cloud & DevOps.
             </p>
             <div className="flex gap-3">
-              {[Github, Linkedin, Twitter].map((Icon, i) => (
+              {[Instagram, Linkedin].map((Icon, i) => (
                 <a
                   key={i}
-                  href="#"
+                  href={
+                    i === 0
+                      ? "https://www.instagram.com/yash_technovates/?hl=en"
+                      : "https://www.linkedin.com/company/yash-technovates/"
+                  }
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={i === 0 ? "Instagram" : "LinkedIn"}
                   className="w-9 h-9 bg-gray-800 hover:bg-blue-600 rounded-lg flex items-center justify-center transition-colors"
                 >
                   <Icon className="w-4 h-4 text-gray-400 hover:text-white" />
@@ -69,14 +76,10 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="text-white font-semibold mb-5 text-sm uppercase tracking-wider">Services</h4>
-            <ul className="space-y-3">
-              {services.map((s) => (
-                <li key={s} className="text-sm">
-                  {s}
-                </li>
-              ))}
-            </ul>
+            <h4 className="text-white font-semibold mb-5 text-sm uppercase tracking-wider">Our Locations</h4>
+            {LOCATIONS.map((c) => (
+              <p key={c}><a href={`https://www.google.com/maps/search/?api=1&query=AASHIK+TECH+${c}`} target="_blank" rel="noreferrer">📍 {c}, Tamil Nadu</a></p>
+            ))}
           </div>
 
           {/* Contact */}

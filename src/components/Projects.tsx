@@ -41,13 +41,13 @@ const projects = [
 
 export default function Projects() {
   return (
-    <section id="projects" className="py-24 bg-gray-50">
+    <section id="projects" className="py-16 bg-gray-50">
       <div className="max-w-6xl mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
           <span className="text-blue-600 font-semibold text-sm uppercase tracking-widest">Our Work</span>
           <h2 className="text-4xl md:text-5xl font-extrabold text-gray-900 mt-3 mb-4">
-            My Projects
+            Our Projects
           </h2>
           <div className="w-16 h-1 bg-blue-600 rounded-full mx-auto mb-6" />
           <p className="text-gray-500 text-lg max-w-xl mx-auto">

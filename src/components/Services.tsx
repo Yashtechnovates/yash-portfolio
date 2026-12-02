@@ -72,7 +72,7 @@ export default function Services() {
   };
 
   return (
-    <section id="services" className="py-24 bg-white">
+    <section id="services" className="py-16 bg-white">
       <div className="max-w-6xl mx-auto px-6">
         {/* Header */}
         <div className="text-center mb-16">
